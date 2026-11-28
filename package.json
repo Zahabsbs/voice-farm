@@ -1,0 +1,21 @@
+{
+  "name": "voice-farm",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Пиксельная ферма, где нейросеть создаёт что угодно. Мультиплеер по коду комнаты.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "trystero": "0.27.0"
+  },
+  "devDependencies": {
+    "phaser": "^3.90.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

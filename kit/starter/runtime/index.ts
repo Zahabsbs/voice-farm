@@ -1,0 +1,10 @@
+// Starter runtime (dev kit §16) — one import for a game: import { startGame, GameBase, input, audio, t, L } from '@shared/starter/runtime';
+export { startGame, App, GameBase, MenuScene, ShellScene, logicalSize, openWin, confirmWin, toast, Win, OptionList } from './app';
+export type { GameConfig, Item } from './app';
+export { input, keyName } from './input';
+export type { ActionDef } from './input';
+export { audio } from './audio';
+export { t, L, addStrings, setLang, getLang } from './i18n';
+export type { Tr, Lang } from './i18n';
+export { missingGlyphs, FONT } from './fonts';
+export { Platform } from './platform';
